@@ -28,21 +28,6 @@
 <br>
 
 <div align="center">
-  <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📄 Resume & Portfolio 📄 </h2>
-
-  <div align="center">
-    <a href="./resume.pdf">
-      <img src="https://img.shields.io/badge/이력서-4285F4?style=for-the-badge&logo=readthedocs&logoColor=white">
-    </a>
-    <a href="./portfolio.pdf">
-      <img src="https://img.shields.io/badge/포트폴리오-FF6F61?style=for-the-badge&logo=readme&logoColor=white">
-    </a>
-  </div>
-</div>
-
-<br>
-
-<div align="center">
   <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> ✨ Tech Stack ✨ </h2>
 
   <div align="center">
