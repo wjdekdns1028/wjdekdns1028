@@ -39,35 +39,3 @@
     <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=MariaDB&logoColor=white">
   </div>
 </div>
-
-<br>
-
-<div align="center">
-  <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🚀 Projects </h2>
-
-  <table align="center">
-    <tr>
-      <td align="center">
-        <b>🚇 Seoulmate</b><br>
-        <sub>서울 생활 도우미 서비스</sub><br><br>
-        <a href="https://github.com/seoulmate7" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-        </a>
-      </td>
-      <td align="center">
-        <b>🌱 Seasonthon Team 73</b><br>
-        <sub>구름톤 해커톤 프로젝트</sub><br><br>
-        <a href="https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_73_BE" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-        </a>
-      </td>
-      <td align="center">
-        <b>🦁 LikeLion 13th Team04</b><br>
-        <sub>멋쟁이사자처럼 팀 프로젝트</sub><br><br>
-        <a href="https://github.com/LikeLion-13th-SKHU/LikeLion-13th-TEAM04-BE" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
