@@ -19,7 +19,7 @@
 
 <h2 align="center">📧 Email 📧</h2>
 <p align="center">
-  <strong>wjdekdns0218@gmail.com</strong>
+  <strong>dev.daun1028@gmail.com</strong>
 </p>
 
 <br>
